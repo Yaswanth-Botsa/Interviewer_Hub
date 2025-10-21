@@ -1,0 +1,335 @@
+
+# /data/data.py
+
+interviewers = [
+    {
+        "availability": ["Monday", "Wednesday", "Friday"],
+        "company": "Google",
+        "experience": 8,
+        "id": 1,
+        "image": "https://randomuser.me/api/portraits/women/1.jpg",
+        "name": "Sarah Johnson",
+        "rate": 75,
+        "skills": ["Machine Learning", "Python", "TensorFlow", "Neural Networks"],
+        "title": "Senior ML Engineer"
+    },
+    {
+        "availability": ["Tuesday", "Thursday"],
+        "company": "Facebook",
+        "experience": 6,
+        "id": 2,
+        "image": "https://randomuser.me/api/portraits/men/1.jpg",
+        "name": "Michael Chen",
+        "rate": 65,
+        "skills": ["React", "TypeScript", "Frontend Architecture", "GraphQL"],
+        "title": "Frontend Lead"
+    },
+    {
+        "availability": ["Weekdays"],
+        "company": "Amazon",
+        "experience": 7,
+        "id": 3,
+        "image": "https://randomuser.me/api/portraits/men/2.jpg",
+        "name": "David Kim",
+        "rate": 80,
+        "skills": ["AWS", "Cloud Infrastructure", "DevOps", "Terraform"],
+        "title": "Cloud Architect"
+    },
+    {
+        "availability": ["Weekends"],
+        "company": "Netflix",
+        "experience": 5,
+        "id": 4,
+        "image": "https://randomuser.me/api/portraits/women/2.jpg",
+        "name": "Emily Wilson",
+        "rate": 70,
+        "skills": ["Data Pipelines", "Spark", "Big Data", "Scala"],
+        "title": "Data Engineer"
+    },
+    {
+        "availability": ["Monday", "Wednesday", "Friday"],
+        "company": "Microsoft",
+        "experience": 9,
+        "id": 5,
+        "image": "https://randomuser.me/api/portraits/men/3.jpg",
+        "name": "James Rodriguez",
+        "rate": 85,
+        "skills": ["Azure", ".NET Core", "Cloud Security", "C#"],
+        "title": "Cloud Developer"
+    },
+    {
+        "availability": ["Tuesday", "Thursday"],
+        "company": "Apple",
+        "experience": 4,
+        "id": 6,
+        "image": "https://randomuser.me/api/portraits/women/3.jpg",
+        "name": "Lisa Wong",
+        "rate": 60,
+        "skills": ["Swift", "iOS Development", "Mobile UI", "ARKit"],
+        "title": "iOS Engineer"
+    },
+    {
+        "availability": ["Monday", "Wednesday"],
+        "company": "NVIDIA",
+        "experience": 10,
+        "id": 7,
+        "image": "https://randomuser.me/api/portraits/men/4.jpg",
+        "name": "Robert Zhang",
+        "rate": 90,
+        "skills": ["CUDA", "GPU Programming", "Deep Learning", "Computer Vision"],
+        "title": "AI Hardware Engineer"
+    },
+    {
+        "availability": ["Friday", "Saturday"],
+        "company": "OpenAI",
+        "experience": 11,
+        "id": 8,
+        "image": "https://randomuser.me/api/portraits/men/5.jpg",
+        "name": "William Liu",
+        "rate": 95,
+        "skills": ["LLMs", "Natural Language Processing", "PyTorch", "Research"],
+        "title": "NLP Researcher"
+    },
+    {
+        "availability": ["Weekdays"],
+        "company": "IBM",
+        "experience": 12,
+        "id": 9,
+        "image": "https://randomuser.me/api/portraits/women/4.jpg",
+        "name": "Maria Garcia",
+        "rate": 100,
+        "skills": ["Quantum Computing", "Qiskit", "Algorithms", "Physics"],
+        "title": "Quantum Engineer"
+    },
+    {
+        "availability": ["Tuesday", "Thursday"],
+        "company": "Intel",
+        "experience": 6,
+        "id": 10,
+        "image": "https://randomuser.me/api/portraits/men/6.jpg",
+        "name": "Thomas Lee",
+        "rate": 75,
+        "skills": ["C++", "Low-Level Programming", "Embedded Systems", "Rust"],
+        "title": "Systems Programmer"
+    },
+    {
+        "availability": ["Monday", "Wednesday", "Friday"],
+        "company": "Adobe",
+        "experience": 5,
+        "id": 11,
+        "image": "https://randomuser.me/api/portraits/women/5.jpg",
+        "name": "Jennifer Park",
+        "rate": 70,
+        "skills": ["UI/UX Design", "Figma", "Design Systems", "Frontend"],
+        "title": "Product Designer"
+    },
+    {
+        "availability": ["Weekends"],
+        "company": "Spotify",
+        "experience": 4,
+        "id": 12,
+        "image": "https://randomuser.me/api/portraits/men/7.jpg",
+        "name": "Daniel Smith",
+        "rate": 65,
+        "skills": ["Recommendation Systems", "Machine Learning", "Python", "Big Data"],
+        "title": "ML Engineer"
+    },
+    {
+        "availability": ["Weekdays"],
+        "company": "Airbnb",
+        "experience": 7,
+        "id": 13,
+        "image": "https://randomuser.me/api/portraits/women/6.jpg",
+        "name": "Sophia Martinez",
+        "rate": 80,
+        "skills": ["Fullstack Development", "React", "Node.js", "TypeScript"],
+        "title": "Senior Software Engineer"
+    },
+    {
+        "availability": ["Tuesday", "Thursday"],
+        "company": "Salesforce",
+        "experience": 8,
+        "id": 14,
+        "image": "https://randomuser.me/api/portraits/men/8.jpg",
+        "name": "Christopher Taylor",
+        "rate": 85,
+        "skills": ["CRM Systems", "Apex", "SaaS", "Enterprise Software"],
+        "title": "Solutions Architect"
+    },
+    {
+        "availability": ["Monday", "Wednesday", "Friday"],
+        "company": "Tesla",
+        "experience": 9,
+        "id": 15,
+        "image": "https://randomuser.me/api/portraits/women/7.jpg",
+        "name": "Jessica Brown",
+        "rate": 90,
+        "skills": ["Autonomous Vehicles", "Computer Vision", "Robotics", "C++"],
+        "title": "Autopilot Engineer"
+    },
+    {
+        "availability": ["Weekends"],
+        "company": "Palantir",
+        "experience": 6,
+        "id": 16,
+        "image": "https://randomuser.me/api/portraits/men/9.jpg",
+        "name": "Matthew Wilson",
+        "rate": 75,
+        "skills": ["Data Security", "Privacy", "Big Data", "Government Systems"],
+        "title": "Security Engineer"
+    },
+    {
+        "availability": ["Weekdays"],
+        "company": "Robinhood",
+        "experience": 5,
+        "id": 17,
+        "image": "https://randomuser.me/api/portraits/women/8.jpg",
+        "name": "Amanda Clark",
+        "rate": 70,
+        "skills": ["FinTech", "React Native", "Mobile Development", "Swift"],
+        "title": "Mobile Engineer"
+    },
+    {
+        "availability": ["Tuesday", "Thursday"],
+        "company": "Twitch",
+        "experience": 4,
+        "id": 18,
+        "image": "https://randomuser.me/api/portraits/men/10.jpg",
+        "name": "Kevin Adams",
+        "rate": 65,
+        "skills": ["Live Streaming", "Video Encoding", "WebRTC", "AWS"],
+        "title": "Streaming Engineer"
+    },
+    {
+        "availability": ["Monday", "Wednesday", "Friday"],
+        "company": "Reddit",
+        "experience": 7,
+        "id": 19,
+        "image": "https://randomuser.me/api/portraits/women/9.jpg",
+        "name": "Nicole King",
+        "rate": 80,
+        "skills": ["Community Platforms", "Scalability", "Moderation Systems", "Python"],
+        "title": "Backend Engineer"
+    },
+    {
+        "availability": ["Weekends"],
+        "company": "Pinterest",
+        "experience": 6,
+        "id": 20,
+        "image": "https://randomuser.me/api/portraits/men/11.jpg",
+        "name": "Richard Scott",
+        "rate": 75,
+        "skills": ["Recommendation Systems", "Machine Learning", "Personalization", "Search"],
+        "title": "ML Engineer"
+    },
+    {
+        "availability": ["Weekdays"],
+        "company": "Snapchat",
+        "experience": 5,
+        "id": 21,
+        "image": "https://randomuser.me/api/portraits/women/10.jpg",
+        "name": "Olivia Green",
+        "rate": 70,
+        "skills": ["AR/VR", "Computer Vision", "3D Graphics", "Mobile Development"],
+        "title": "AR Engineer"
+    },
+    {
+        "availability": ["Tuesday", "Thursday"],
+        "company": "Uber",
+        "experience": 8,
+        "id": 22,
+        "image": "https://randomuser.me/api/portraits/men/12.jpg",
+        "name": "Daniel White",
+        "rate": 85,
+        "skills": ["Geospatial Data", "Maps", "Routing Algorithms", "Go"],
+        "title": "Backend Engineer"
+    },
+    {
+        "availability": ["Monday", "Wednesday", "Friday"],
+        "company": "Lyft",
+        "experience": 6,
+        "id": 23,
+        "image": "https://randomuser.me/api/portraits/women/11.jpg",
+        "name": "Sophie Hall",
+        "rate": 75,
+        "skills": ["Mobile Development", "Kotlin", "Android", "Java"],
+        "title": "Android Engineer"
+    },
+    {
+        "availability": ["Weekends"],
+        "company": "Stripe",
+        "experience": 7,
+        "id": 24,
+        "image": "https://randomuser.me/api/portraits/men/13.jpg",
+        "name": "Brian Wright",
+        "rate": 80,
+        "skills": ["Payments", "Financial Systems", "API Design", "Security"],
+        "title": "Payments Engineer"
+    },
+    {
+        "availability": ["Weekdays"],
+        "company": "Square",
+        "experience": 6,
+        "id": 25,
+        "image": "https://randomuser.me/api/portraits/women/12.jpg",
+        "name": "Emma Baker",
+        "rate": 75,
+        "skills": ["Mobile Payments", "Point of Sale", "Hardware", "Embedded Systems"],
+        "title": "Hardware Engineer"
+    },
+    {
+        "availability": ["Tuesday", "Thursday"],
+        "company": "Coinbase",
+        "experience": 5,
+        "id": 26,
+        "image": "https://randomuser.me/api/portraits/men/14.jpg",
+        "name": "Ryan Nelson",
+        "rate": 70,
+        "skills": ["Blockchain", "Cryptography", "Security", "Distributed Systems"],
+        "title": "Blockchain Engineer"
+    },
+    {
+        "availability": ["Monday", "Wednesday", "Friday"],
+        "company": "GitHub",
+        "experience": 8,
+        "id": 27,
+        "image": "https://randomuser.me/api/portraits/women/13.jpg",
+        "name": "Laura Carter",
+        "rate": 85,
+        "skills": ["Developer Tools", "Git", "Open Source", "Community"],
+        "title": "Developer Advocate"
+    },
+    {
+        "availability": ["Weekends"],
+        "company": "GitLab",
+        "experience": 6,
+        "id": 28,
+        "image": "https://randomuser.me/api/portraits/men/15.jpg",
+        "name": "Mark Roberts",
+        "rate": 75,
+        "skills": ["CI/CD", "DevOps", "Infrastructure", "Cloud"],
+        "title": "DevOps Engineer"
+    },
+    {
+        "availability": ["Weekdays"],
+        "company": "MongoDB",
+        "experience": 7,
+        "id": 29,
+        "image": "https://randomuser.me/api/portraits/women/14.jpg",
+        "name": "Anna Chen",
+        "rate": 80,
+        "skills": ["Database Systems", "NoSQL", "Scalability", "Distributed Systems"],
+        "title": "Database Engineer"
+    },
+    {
+        "availability": ["Tuesday", "Thursday"],
+        "company": "Elastic",
+        "experience": 5,
+        "id": 30,
+        "image": "https://randomuser.me/api/portraits/men/16.jpg",
+        "name": "David Kim",
+        "rate": 70,
+        "skills": ["Search Engines", "Elasticsearch", "Lucene", "Information Retrieval"],
+        "title": "Search Engineer"
+    }
+];
